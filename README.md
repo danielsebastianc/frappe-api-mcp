@@ -17,6 +17,8 @@ Model Context Protocol (MCP) server that exposes a single `frappe_api` tool to c
 ## Local setup
 
 ```bash
+git clone https://github.com/danielsebastianc/frappe-api-mcp.git
+cd frappe-api-mcp
 npm install
 cp .env.example .env
 ```
@@ -47,7 +49,7 @@ Do not put real secrets in committed config files. Prefer environment injection.
   "mcp": {
     "frappe_api": {
       "type": "local",
-      "command": ["node", "/home/ubuntu/codes/frappe-api-mcp/mcp/frappe-api-server.mjs"],
+      "command": ["node", "/path/to/your/folder/mcp/frappe-api-server.mjs"],
       "environment": {
         "FRAPPE_BASE_URL": "http://localhost:8000",
         "FRAPPE_AUTH_TOKEN": "token api_key:api_secret"
