@@ -1,0 +1,14 @@
+{
+  "name": "frappe-api-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server exposing a frappe_api tool for Frappe REST endpoints",
+  "scripts": {
+    "start": "node mcp/frappe-api-server.mjs",
+    "test": "node --test tests/mcp/frappe-api.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1"
+  }
+}
